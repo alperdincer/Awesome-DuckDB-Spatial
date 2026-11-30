@@ -180,5 +180,6 @@ A curated list of resources related to **DuckDB’s geospatial capabilities** (t
 * [QDuckDB on QGIS Plugin Repo](https://plugins.qgis.org/plugins/qduckdb/) - Install via QGIS plugin manager.
 * [Kepler.gl](https://kepler.gl/) - Open-source geospatial analytics tool; includes DuckDB-Wasm-based workflows for client-side filtering/aggregation (varies by deployment).
 * [duckdblabs/duckgl](https://github.com/duckdblabs/duckgl) - Geospatial visualization for DuckDB using deck.gl and MapLibre (experimental).
+* [ubica-ecuador/pacha](https://github.com/ubica-ecuador/pacha) - Grafana stack with DuckDB spatial as a server-side data source and DuckDB-Wasm in the browser, drawing the results on kepler.gl maps ([live gallery](https://pacha.ubica.dev)).
 
 ---
